@@ -272,6 +272,14 @@ a.boton:hover {
     font-size: 13px;
 }
 
+/* ===== SEPARACIÓN DE BOTONES DE PROYECTOS ===== */
+.proyecto-enlaces {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
 /* ===== CONTACTO ===== */
 #contacto {
     text-align: center;
