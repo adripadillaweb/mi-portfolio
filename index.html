@@ -6,24 +6,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mi Portfolio | Adri Padilla</title>
+    <meta name="description" content="Portfolio de Adri Padilla, desarrollador web junior especializado en HTML, CSS y JavaScript.">
+
+    <meta name="theme-color" content="#080A0F">
+
+    <title>Adri Padilla | Junior Web Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-    <!-- CABECERA -->
+    <!-- HEADER -->
     <header>
+
         <h1>Adri</h1>
 
-        <nav>
+        <nav aria-label="Navegación principal">
             <a href="#inicio">Inicio</a>
             <a href="#sobre-mi">Sobre mí</a>
             <a href="#conocimientos">Conocimientos</a>
             <a href="#proyectos">Proyectos</a>
             <a href="#contacto">Contacto</a>
         </nav>
+
     </header>
 
     <main>
@@ -43,8 +52,9 @@
 
                     <p>
                         Desarrollador web junior especializado en HTML, CSS y JavaScript,
-                        con conocimientos de SQL y Git. Interesado en desarrollar
-                        aplicaciones web funcionales y seguir creciendo profesionalmente.
+                        con conocimientos de SQL y Git. Me interesa crear aplicaciones
+                        web funcionales, intuitivas y visualmente atractivas mientras
+                        continúo creciendo profesionalmente.
                     </p>
 
                     <a href="mailto:adripadilla.dev@gmail.com" class="boton">
@@ -54,12 +64,19 @@
                 </div>
 
                 <div class="foto-perfil">
-                    <img src="adri.png" alt="Foto de Adri Padilla">
+
+                    <img
+                        src="adri.png"
+                        alt="Fotografía de Adri Padilla"
+                        loading="eager"
+                    >
+
                 </div>
 
             </div>
 
         </section>
+
 
         <!-- SOBRE MÍ -->
         <section id="sobre-mi">
@@ -68,16 +85,18 @@
 
             <p>
                 Soy desarrollador web junior con interés en el diseño y desarrollo
-                de páginas web. Me gusta aprender nuevas tecnologías y convertir
-                ideas en proyectos digitales.
+                de páginas web. Me gusta aprender nuevas tecnologías, resolver
+                problemas y convertir ideas en proyectos digitales.
             </p>
 
             <p>
                 Cuento con conocimientos de HTML, CSS, JavaScript, SQL y Git,
-                y continúo mejorando mis habilidades mediante proyectos prácticos.
+                y continúo mejorando mis habilidades mediante proyectos prácticos
+                y aprendizaje constante.
             </p>
 
         </section>
+
 
         <!-- CONOCIMIENTOS -->
         <section id="conocimientos">
@@ -86,39 +105,81 @@
 
             <div class="tecnologias">
 
-                <div class="tecnologia">
+                <article class="tecnologia">
+
                     <h3>HTML</h3>
-                    <p>Estructura y contenido de páginas web.</p>
-                </div>
 
-                <div class="tecnologia">
+                    <p>
+                        Estructura semántica y organización del contenido
+                        de páginas web.
+                    </p>
+
+                </article>
+
+
+                <article class="tecnologia">
+
                     <h3>CSS</h3>
-                    <p>Diseño, estilos y adaptación responsive.</p>
-                </div>
 
-                <div class="tecnologia">
+                    <p>
+                        Diseño de interfaces, estilos modernos
+                        y adaptación responsive.
+                    </p>
+
+                </article>
+
+
+                <article class="tecnologia">
+
                     <h3>JavaScript</h3>
-                    <p>Interactividad y funcionalidades web.</p>
-                </div>
 
-                <div class="tecnologia">
+                    <p>
+                        Desarrollo de funcionalidades e interactividad
+                        en aplicaciones web.
+                    </p>
+
+                </article>
+
+
+                <article class="tecnologia">
+
                     <h3>SQL</h3>
-                    <p>Consultas y gestión de bases de datos.</p>
-                </div>
 
-                <div class="tecnologia">
+                    <p>
+                        Consultas, gestión y manipulación
+                        de bases de datos.
+                    </p>
+
+                </article>
+
+
+                <article class="tecnologia">
+
                     <h3>Git</h3>
-                    <p>Control de versiones de proyectos.</p>
-                </div>
 
-                <div class="tecnologia">
+                    <p>
+                        Control de versiones y seguimiento
+                        de cambios en proyectos.
+                    </p>
+
+                </article>
+
+
+                <article class="tecnologia">
+
                     <h3>GitHub</h3>
-                    <p>Almacenamiento y publicación de código.</p>
-                </div>
+
+                    <p>
+                        Gestión de repositorios y publicación
+                        de proyectos mediante GitHub Pages.
+                    </p>
+
+                </article>
 
             </div>
 
         </section>
+
 
         <!-- PROYECTOS -->
         <section id="proyectos">
@@ -127,42 +188,52 @@
 
             <div class="proyectos-container">
 
-                <div class="proyecto">
+                <article class="proyecto">
 
-                    <h3>Pet Registry 🐾</h3>
+                    <h3>Pet Registry <span aria-hidden="true">🐾</span></h3>
 
                     <p>
-                        Aplicación web para registrar mascotas mediante un formulario
-                        y mostrar la información en una lista.
+                        Aplicación web para registrar mascotas mediante
+                        un formulario y mostrar la información introducida
+                        en una lista dinámica.
                     </p>
 
                     <div class="tecnologias-proyecto">
+
                         <span>HTML</span>
                         <span>CSS</span>
                         <span>JavaScript</span>
+
                     </div>
 
-                    <a
-                        href="https://github.com/adripadillaweb/pet-registry"
-                        class="boton"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        Ver código
-                    </a>
+                    <div class="proyecto-enlaces">
 
-                    <a
-                        href="https://adripadillaweb.github.io/pet-registry/"
-                        class="boton"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        Ver proyecto
-                    </a>
+                        <a
+                            href="https://github.com/adripadillaweb/pet-registry"
+                            class="boton"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Ver código
+                        </a>
 
-                </div>
+                        <a
+                            href="https://adripadillaweb.github.io/pet-registry/"
+                            class="boton"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Ver proyecto
+                        </a>
+
+                    </div>
+
+                </article>
 
             </div>
 
         </section>
+
 
         <!-- CONTACTO -->
         <section id="contacto">
@@ -170,7 +241,8 @@
             <h2>Contacto</h2>
 
             <p>
-                ¿Te gustaría contactar conmigo? Puedes hacerlo a través de:
+                ¿Te gustaría contactar conmigo o conocer más sobre mis proyectos?
+                Puedes encontrarme aquí:
             </p>
 
             <div class="contacto-enlaces">
@@ -182,14 +254,16 @@
                 <a
                     href="https://github.com/adripadillaweb"
                     target="_blank"
-                    rel="noopener noreferrer">
+                    rel="noopener noreferrer"
+                >
                     GitHub
                 </a>
 
                 <a
                     href="https://www.linkedin.com/in/adrianpadillaalvarez/"
                     target="_blank"
-                    rel="noopener noreferrer">
+                    rel="noopener noreferrer"
+                >
                     LinkedIn
                 </a>
 
@@ -199,12 +273,18 @@
 
     </main>
 
-    <!-- PIE DE PÁGINA -->
+
+    <!-- FOOTER -->
     <footer>
-        <p>© 2026 Adri | Mi Portfolio</p>
+
+        <p>© 2026 Adri Padilla | Junior Web Developer</p>
+
     </footer>
 
+
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
+
 </html>
