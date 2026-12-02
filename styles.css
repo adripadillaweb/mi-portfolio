@@ -4,7 +4,7 @@
    Dark / Blue / Modern UI
 ========================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+/* VARIABLES */
 
 :root {
     --bg: #080A0F;
@@ -377,8 +377,6 @@ a.boton:hover {
     margin-top: auto;
 }
 
-/* Ajuste para los enlaces actuales del HTML */
-
 .proyecto a.boton {
     margin: 5px 5px 0 0;
 }
@@ -555,6 +553,7 @@ a:focus-visible {
 /* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
+
     *,
     *::before,
     *::after {
